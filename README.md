@@ -1,13 +1,13 @@
 # HelpDesk TI · versão em microsserviços
 
-> 🎥 **Vídeo de demonstração:** _(o link será colocado aqui)_
+> 🎥 **Vídeo de demonstração:** [Assistir no Google Drive](https://drive.google.com/file/d/1wzNCTRWAfj4pQtIa2Rk1UmH1W_9dP2cg/view?usp=sharing)
 
 Sistema de chamados de TI (no estilo de um GLPI simplificado), feito em **Python + FastAPI**.
 Esta é a versão em **microsserviços** do desafio de Arquitetura de Software ([DESAFIO.md](DESAFIO.md)):
 o monólito original foi dividido em **três serviços independentes**, cada um com o seu banco,
 e um **API Gateway** que é o único ponto de entrada.
 
-**Aluno:** Pedro ([@pedromarcs](https://github.com/pedromarcs))
+**Aluno:** Pedro Marcos de Lima Macedo · **Matrícula:** 01822171 ([@pedromarcs](https://github.com/pedromarcs))
 
 O monólito original continua no histórico do Git, marcado com a tag
 [`monolito-original`](https://github.com/pedromarcs/helpdesk-microsservicos-pedro/tree/monolito-original).
